@@ -1,5 +1,8 @@
 # MVP _ CSV Cleaning Pipeline
 
+## Application Preview 
+![Application Screenshot](screenshots/combined.png)
+
 A simple Data Engineering project built using **Streamlit** and **PySpark**.
 
 ## Features
